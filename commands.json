@@ -1,0 +1,34 @@
+[
+  {
+    "name": "filter",
+    "file": "src/commands/filter.js"
+  },
+  {
+    "name": "help",
+    "file": "src/commands/help.js"
+  },
+  {
+    "name": "last",
+    "file": "src/commands/last.js"
+  },
+  {
+    "name": "list",
+    "file": "src/commands/list.js"
+  },
+  {
+    "name": "start",
+    "file": "src/commands/start.js"
+  },
+  {
+    "name": "status",
+    "file": "src/commands/status.js"
+  },
+  {
+    "name": "unwatch",
+    "file": "src/commands/unwatch.js"
+  },
+  {
+    "name": "watch",
+    "file": "src/commands/watch.js"
+  }
+]
